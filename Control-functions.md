@@ -221,12 +221,12 @@ void loop(){
 }
 ```
 
-### readOrder()
+### readOrders()
 ***
 **Syntaxe**
 ```
-myRobot.readOrder(&hardwareSerial);
-myRobot.readOrder(&file);
+myRobot.readOrders(hardwareSerial);
+myRobot.readOrders(&file);
 ```
 
 **Description**
