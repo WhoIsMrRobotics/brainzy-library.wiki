@@ -130,7 +130,7 @@ myRobot.translate(distance);
 
 **Description**
 
-_translate()_ permet translater _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction _slaved()_). La fonction ne renvoie aucune variable et prend comme argument soit les coordonnées (_float_ en millimètre) du point d'arrivé (uniquement pour le mode omnidirectionel) soit la distance (_float_ en millimètre) à parcourir.
+_translate()_ permet translater _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme argument soit les coordonnées (_float_ en millimètre) du point d'arrivé (uniquement pour le mode omnidirectionel) soit la distance (_float_ en millimètre) à parcourir.
 
 **Exemples**
 ```
@@ -167,7 +167,7 @@ myRobot.turn(angle);
 
 **Description**
 
-_turn()_ permet de tourner _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction _slaved()_). La fonction ne renvoie aucune variable et prend comme argument un _float_ traduisant la rotation en degré à effectuer.
+_turn()_ permet de tourner _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme argument un _float_ traduisant la rotation en degré à effectuer.
 
 **Exemples**
 ```
@@ -192,7 +192,7 @@ myRobot.isActionDone();
 
 **Description**
 
-_isActionDone()_ permet de vérifier si _myRobot_ a finit une action/déplacement, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction _slaved()_). La fonction renvoie un booléen FALSE si _myRobot_ est en déplacement, TRUE sinon et ne prend aucun argument.
+_isActionDone()_ permet de vérifier si _myRobot_ a finit une action/déplacement, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction renvoie un booléen FALSE si _myRobot_ est en déplacement, TRUE sinon et ne prend aucun argument.
 
 **Exemples**
 ```
