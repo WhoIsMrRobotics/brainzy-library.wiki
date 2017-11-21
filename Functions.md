@@ -35,13 +35,13 @@ Pour déplacer votre robot.
 
 ### Odometric functions
 Pour connaître la position de votre robot.
-* getWheelAngularPosition()
-* resetWheelAngularPositions()
-* setPosition()
-* getPosition()
-* getXPosition()
-* getYPosition()
-* getAngularPosition()
+* [getWheelAngularPosition()](./Odometric-functions#getwheelangularposition)
+* [resetWheelAngularPositions()](./Odometric-functions#resetwheelangularpositions)
+* [setPosition()](./Odometric-functions#setposition)
+* [getPosition()](./Odometric-functions#getposition)
+* [getXPosition()](./Odometric-functions#getxposition)
+* [getYPosition()](./Odometric-functions#getyposition)
+* [getAngularPosition()](./Odometric-functions#getangularposition)
 
 ### Autres
 * getVoltage()
