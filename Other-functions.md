@@ -5,8 +5,10 @@
 * [noBlink()](./Other-functions#noblink)
 * [run()](./Other-functions#run)
 
-### getVoltage()
 ***
+
+### getVoltage()
+
 **Syntaxe**
 ```
 myRobot.getVoltage();
@@ -46,8 +48,10 @@ void loop(){
 }
 ```
 
-### blink()
 ***
+
+### blink()
+
 **Syntaxe**
 ```
 myRobot.blink(duration);
@@ -84,8 +88,10 @@ void loop(){
 }
 ```
 
-### noBlink()
 ***
+
+### noBlink()
+
 **Syntaxe**
 ```
 myRobot.noBlink();
@@ -111,8 +117,10 @@ void loop(){
 }
 ```
 
-### run()
 ***
+
+### run()
+
 **Syntaxe**
 ```
 myRobot.run();
