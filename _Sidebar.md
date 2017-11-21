@@ -9,6 +9,8 @@
 ## [BRAINZY FUNCTIONS](./Functions)
 ### [Setting functions](./Setting-functions)
 ### [Control functions](./Control-functions)
+### Odometric functions
+### Autres
 
 ## FAQ
 
