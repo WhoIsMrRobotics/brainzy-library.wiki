@@ -1,3 +1,24 @@
+# BRAINZY Class
+La classe BRAINZY présente de nombreuses fonctions permettant de simplifier la programmation de votre BRAINZY Board.
+| Setup functions            | Control functions |      |     |
+| :------------------------: |:-----------------:| :---:|:---:|
+| setMode                    | motorWrite        | getWheelAngularPosition | getVoltage |
+| setWidth                   | setSpeed          | resetWheelAngularPositions | blink |
+| getWidth                   | slaved            | setPosition | noBlink |
+| setDiameterWheel           | noSlaved          | getPosition | run |
+| getDiameterWheel           | stop              | getXPosition |
+| setMaxTranslationVelocity  | translate         | getYPosition |
+| getMaxTranslationVelocity  | turn              | getAngularPosition |
+| setMaxRotationVelocity     | isActionDone      | readOrders |
+| getMaxRotationVelocity     |  |  |
+| setTranslationAcceleration |  |  | 
+| getTranslationAcceleration |  |  |
+| setRotationAcceleration    |  |  |
+| getRotationAcceleration    |  |  |
+| attachMotors               |  |  |
+| attachEncoders             |  |  |
+| attachBattery              |  |  |
+
 ### setMode()
 ***
 **Syntax**
