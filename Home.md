@@ -18,7 +18,7 @@ Vous y trouverez toutes les informations nécessaires pour mettre en oeuvre votr
 **[BRAINZY FUNCTIONS](./Functions)**
 * [Setting functions](./Setting-functions)
 * [Control functions](./Control-functions)
-* Odometric functions
+* [Odometric functions](./Odometric-functions)
 * Autres
 
 **FAQ**
