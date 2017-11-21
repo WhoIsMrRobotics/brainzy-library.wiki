@@ -348,8 +348,8 @@ void loop(){}
 ***
 **Syntaxe**
 ```
-myRobot.attachMotors(leftmotor1,leftmotor2,rightmotor1,rightmotor2);
-myRobot.attachMotors(leftmotor1,leftmotor2,rightmotor1,rightmotor2,frontmotor1,frontmotor2);
+myRobot.attachMotors(leftmotor1,leftmotor2,rightmotor1,rightmotor2); //For differential robot
+myRobot.attachMotors(leftmotor1,leftmotor2,rightmotor1,rightmotor2,frontmotor1,frontmotor2); //For omnidirectional robot
 ```
 
 **Description**
@@ -370,8 +370,8 @@ void loop(){}
 ***
 **Syntaxe**
 ```
-myRobot.attachEncoders(leftencoderA,leftencoderB,rightencoderA,rightencoderB);
-myRobot.attachEncoders(leftencoderA,leftencoderB,rightencoderA,rightencoderB,frontencoderA,frontencoderB);
+myRobot.attachEncoders(leftencoderA,leftencoderB,rightencoderA,rightencoderB); //For differential robot
+myRobot.attachEncoders(leftencoderA,leftencoderB,rightencoderA,rightencoderB,frontencoderA,frontencoderB); //For omnidirectional robot
 ```
 
 **Description**
