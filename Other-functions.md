@@ -70,6 +70,18 @@ void loop(){
  myRobot.run();
 }
 ```
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+unsigned long duration = 1000;
+void setup(){
+ myRobot.setMode(DIFFERENTIAL);
+ myRobot.blink(duration);
+}
+void loop(){
+ myRobot.run();
+}
+```
 
 ### noBlink()
 ***
