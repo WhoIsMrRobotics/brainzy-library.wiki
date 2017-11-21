@@ -247,62 +247,62 @@ myRobot.getTranslationAcceleration();
 **Description**
 
 _getTranslationAcceleration()_ permet de récupérer l'accélération en translation de _myRobot_.
-La fonction renvoie un _float_ traduisant une vitesse (unité à définir) et ne prend aucun argument en entrée.
+La fonction renvoie un _float_ traduisant une accélération (unité à définir) et ne prend aucun argument en entrée.
 
 **Examples**
 ```
 BRAINZY myRobot;
-float speed = 0.;
+float acc = 0.;
 void setup(){
- speed = myRobot.getMaxTranslationVelocity();
+ acc = myRobot.getMaxTranslationVelocity();
 }
 ```
 
-### setMaxRotationVelocity()
+### setRotationAcceleration()
 ***
 **Syntax**
 ```
-myRobot.setMaxRotationVelocity(v)
+myRobot.setRotationAcceleration(v)
 ```
 
 **Description**
 
-_setMaxRotationVelocity()_ permet de redéfinir la vitesse de rotation de _myRobot_.
-La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une vitesse de rotation (unité à définir).
+_setRotationAcceleration()_ permet de redéfinir la accélération en rotation de _myRobot_.
+La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une accélération (unité à définir).
 
 **Examples**
 ```
 BRAINZY myRobot;
 void setup(){
- myRobot.setMaxRotationVelocity(0.15);
+ myRobot.setRotationAcceleration(0.00015);
 }
 ```
 ```
 BRAINZY myRobot;
-float speed = 0.15;
+float speed = 0.00015;
 void setup(){
- myRobot.setMaxRotationVelocity(speed);
+ myRobot.setRotationAcceleration(speed);
 }
 ```
 
-### getMaxRotationVelocity()
+### getRotationAcceleration()
 ***
 **Syntax**
 ```
-myRobot.getMaxRotationVelocity();
+myRobot.getRotationAcceleration();
 ```
 
 **Description**
 
-_getMaxRotationVelocity()_ permet de récupérer la vitesse de rotation de _myRobot_.
-La fonction renvoie un _float_ traduisant une vitesse de rotation (unité à définir) et ne prend aucun argument en entrée.
+_getRotationAcceleration()_ permet de récupérer l'accélération en rotation de _myRobot_.
+La fonction renvoie un _float_ traduisant une accélération (unité à définir) et ne prend aucun argument en entrée.
 
 **Examples**
 ```
 BRAINZY myRobot;
-float speed = 0.;
+float acc = 0.;
 void setup(){
- speed = myRobot.getMaxRotationVelocity();
+ acc = myRobot.getRotationAcceleration();
 }
 ```
 
