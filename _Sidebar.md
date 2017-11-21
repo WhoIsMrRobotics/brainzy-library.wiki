@@ -1,16 +1,13 @@
-### INTRO
+### [INTRO][home]
 
 ### DOWNLOADS
 
-### GETTING STARTED
+### [GETTING STARTED][start]
 
 ### HARDWARE SET-UP
 
-### BRAINZY MAIN FUNCTIONS
-* [Home][home]
-* [Getting started][start]
-* [Reference language][ref]
-  * [Setting function][refsetfunc]
+### [BRAINZY FUNCTIONS][ref]
+* [Setting function][refsetfunc]
 
 ### FAQ
 
