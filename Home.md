@@ -6,7 +6,7 @@ Vous y trouverez toutes les informations nécessaires pour mettre en oeuvre votr
 
 **[INTRO](./Home)**
 
-**[DOWNLOADS & INSTALLATIONS](./downloads--installations)**
+**[DOWNLOADS & INSTALLATIONS](./Downloads)**
 * Arduino IDE
 * Teensyduino
 * BRAINZY Library
