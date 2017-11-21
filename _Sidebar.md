@@ -13,7 +13,7 @@
 ### [Setting functions](./Setting-functions)
 ### [Control functions](./Control-functions)
 ### [Odometric functions](./Odometric-functions)
-### [Autres](./Other-functions)
+### [Other functions](./Other-functions)
 
 ## FAQ
 
