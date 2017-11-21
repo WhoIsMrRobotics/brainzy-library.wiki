@@ -1,3 +1,9 @@
+### Autres
+* [getVoltage()](./Other-functions#getvoltage)
+* [blink()](./Other-functions#blink)
+* [noBlink()](./Other-functions#noblink)
+* [run()](./Other-functions#run)
+
 ### getVoltage()
 ***
 **Syntaxe**
