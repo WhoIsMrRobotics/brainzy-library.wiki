@@ -2,7 +2,7 @@
 La classe BRAINZY présente de nombreuses fonctions permettant de simplifier la programmation de votre BRAINZY Board.
 Nous pouvons distinguer 4 catégories de fonctions. Rappelons aussi que la vous pouvez utiliser toutes les [fonctions proposées par Arduino](https://www.arduino.cc/reference/en/).
 
-**Setting functions**
+### Setting functions
 Pour configurer votre BRAINZY Board et ajuster ses paramètres.
 * [setMode()](./Setting-functions#setmode)
 * [setWidth()](./Setting-functions#setwidth)
@@ -21,7 +21,7 @@ Pour configurer votre BRAINZY Board et ajuster ses paramètres.
 * [attachEncoders()](./Setting-functions#attachencoders)
 * [attachBattery()](./Setting-functions#attachbattery)
 
-**Control functions**
+### Control functions
 Pour déplacer votre robot.
 * motorWrite()
 * setSpeed()
@@ -33,7 +33,7 @@ Pour déplacer votre robot.
 * isActionDone()
 * readOrders()
 
-**Odometric functions**
+### Odometric functions
 Pour connaître la position de votre robot.
 * getWheelAngularPosition()
 * resetWheelAngularPositions()
@@ -43,7 +43,7 @@ Pour connaître la position de votre robot.
 * getYPosition()
 * getAngularPosition()
 
-**Autres**
+### Autres
 * getVoltage()
 * blink()
 * noBlink()
