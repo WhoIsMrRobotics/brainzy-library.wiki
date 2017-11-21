@@ -1,6 +1,6 @@
 # Langage de référence
 La classe BRAINZY présente de nombreuses fonctions permettant de simplifier la programmation de votre BRAINZY Board.
-Nous pouvons distinguer 4 catégories de fonctions. Rappelons aussi que la vous pouvez utiliser toutes les [fonctions proposées par Arduino](https://www.arduino.cc/reference/en/).
+Nous pouvons distinguer 4 catégories de fonctions. Rappelons aussi que vous pouvez utiliser toutes les [fonctions proposées par Arduino](https://www.arduino.cc/reference/en/).
 
 ### Setting functions
 Pour configurer votre BRAINZY Board et ajuster ses paramètres.
