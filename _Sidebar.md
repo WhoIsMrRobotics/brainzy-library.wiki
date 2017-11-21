@@ -1,4 +1,4 @@
-# My menu
+# BRAINZY Wiki
 * [Home][home]
 * [Getting started][start]
 * [Reference language][ref]
