@@ -1,0 +1,3 @@
+Bienvenue dans le wiki BRAINZY !
+
+Vous y trouverez toutes les informations nécessaires pour mettre en oeuvre votre projet, vos créations...
