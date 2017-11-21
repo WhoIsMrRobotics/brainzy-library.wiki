@@ -20,7 +20,7 @@ myRobot.getWheelAngularPosition(motorid);
 _getWheelAngularPosition()_ permet de récupérer la position angulaire du moteur _motorid_ de _myRobot_.
 La fonction renvoie un _float_, angle en degré, et prend comme argument l'identifiant du moteur _motorid_ : _LEFTMOTOR_, _RIGHTMOTOR_, _FRONTMOTOR_.
 
-Pour utiliser cette fonction, la fonction _run()_ doit être présente dans la loop.
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
 ```
