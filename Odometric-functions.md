@@ -1,3 +1,13 @@
+# Odometric functions
+Pour connaître la position de votre robot.
+* [getWheelAngularPosition()](./Odometric-functions#getwheelangularposition)
+* [resetWheelAngularPositions()](./Odometric-functions#resetwheelangularpositions)
+* [setPosition()](./Odometric-functions#setposition)
+* [getPosition()](./Odometric-functions#getposition)
+* [getXPosition()](./Odometric-functions#getxposition)
+* [getYPosition()](./Odometric-functions#getyposition)
+* [getAngularPosition()](./Odometric-functions#getangularposition)
+
 ### getWheelAngularPosition()
 ***
 **Syntaxe**
