@@ -1,3 +1,22 @@
+# Setting functions
+Pour configurer votre BRAINZY Board et ajuster ses paramètres.
+* [setMode()](./Setting-functions#setmode)
+* [setWidth()](./Setting-functions#setwidth)
+* [getWidth()](./Setting-functions#getwidth)
+* [setDiameterWheel()](./Setting-functions#setdiameterwheel)
+* [getDiameterWheel()](./Setting-functions#getdiameterwheel)
+* [setMaxTranslationVelocity()](./Setting-functions#setmaxtranslationvelocity)
+* [getMaxTranslationVelocity()](./Setting-functions#getmaxtranslationvelocity)
+* [setMaxRotationVelocity()](./Setting-functions#setmaxrotationvelocity)
+* [getMaxRotationVelocity()](./Setting-functions#getmaxrotationvelocity)
+* [setTranslationAcceleration()](./Setting-functions#settranslationacceleration)
+* [getTranslationAcceleration()](./Setting-functions#gettranslationacceleration)
+* [setRotationAcceleration()](./Setting-functions#setrotationacceleration)
+* [getRotationAcceleration()](./Setting-functions#getrotationacceleration)
+* [attachMotors()](./Setting-functions#attachmotors)
+* [attachEncoders()](./Setting-functions#attachencoders)
+* [attachBattery()](./Setting-functions#attachbattery)
+
 ### setMode()
 ***
 **Syntaxe**
