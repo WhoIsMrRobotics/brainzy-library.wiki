@@ -17,6 +17,6 @@
 
 ## FAQ
 
-## LINKS
+## [LINKS](./Links)
 
 ## [LICENSE](./License)
