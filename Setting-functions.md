@@ -12,6 +12,7 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée l'une d
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
@@ -32,12 +33,14 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.setWidth(250.);
 }
 ```
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float diameter = 250.;
 void setup(){
@@ -59,6 +62,7 @@ La fonction renvoie un _float_ traduisant une longueur géométrique en millimè
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float diameter = 0.;
 void setup(){
@@ -80,12 +84,14 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.setDiameterWheel(60.);
 }
 ```
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float diameter = 60.;
 void setup(){
@@ -107,6 +113,7 @@ La fonction renvoie un _float_ traduisant une longueur géométrique en millimè
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float diameter = 0.;
 void setup(){
@@ -128,12 +135,14 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.setMaxTranslationVelocity(0.5);
 }
 ```
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float speed = 0.5;
 void setup(){
@@ -155,6 +164,7 @@ La fonction renvoie un _float_ traduisant une vitesse (unité à définir) et ne
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float speed = 0.;
 void setup(){
@@ -176,12 +186,14 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.setMaxRotationVelocity(0.15);
 }
 ```
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float speed = 0.15;
 void setup(){
@@ -203,6 +215,7 @@ La fonction renvoie un _float_ traduisant une vitesse de rotation (unité à dé
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float speed = 0.;
 void setup(){
@@ -224,12 +237,14 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.setTranslationAcceleration(0.00025);
 }
 ```
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float acc = 0.00025;
 void setup(){
@@ -251,6 +266,7 @@ La fonction renvoie un _float_ traduisant une accélération (unité à définir
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float acc = 0.;
 void setup(){
@@ -272,12 +288,14 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.setRotationAcceleration(0.00015);
 }
 ```
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float speed = 0.00015;
 void setup(){
@@ -299,6 +317,7 @@ La fonction renvoie un _float_ traduisant une accélération (unité à définir
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 float acc = 0.;
 void setup(){
@@ -320,6 +339,7 @@ _attachMotors()_ permet de définir les pins de sortie des moteurs de _myRobot_.
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.attachMotors(MOT1_1,MOT1_2,MOT2_1,MOT2_2,MOT3_1,MOT3_2);
@@ -340,6 +360,7 @@ _attachEncoders()_ permet de définir les pins d'entrée des codeurs incrémenta
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.attachEncoders(ENC1_A, ENC1_B, ENC2_A, ENC2_B, ENC3_A, ENC3_B);
@@ -359,6 +380,7 @@ _attachBattery()_ permet de définir les pins d'entrée des cellules de la batte
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.attachBattery(BATT1, BATT2, BATT3);
