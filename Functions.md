@@ -44,7 +44,7 @@ Pour connaître la position de votre robot.
 * [getAngularPosition()](./Odometric-functions#getangularposition)
 
 ### Autres
-* getVoltage()
-* blink()
-* noBlink()
-* run()
+* [getVoltage()](./Other-functions#getvoltage)
+* [blink()](./Other-functions#blink)
+* [noBlink()](./Other-functions#noblink)
+* [run()](./Other-functions#run)
