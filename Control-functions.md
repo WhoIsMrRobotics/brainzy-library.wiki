@@ -47,3 +47,164 @@ void setup(){
 }
 void loop(){}
 ```
+
+### slaved()
+***
+**Syntaxe**
+```
+myRobot.slaved();
+```
+
+**Description**
+
+_slaved()_ permet d'activer l'asservissement en position de la fonction _run()_. La fonction ne renvoie aucune variable et ne prend aucun argument.
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+}
+void loop(){
+ myRobot.run();
+}
+```
+
+### slaved()
+***
+**Syntaxe**
+```
+myRobot.noSlaved();
+```
+
+**Description**
+
+_noSlaved()_ permet de désactiver l'asservissement en position de la fonction _run()_. La fonction ne renvoie aucune variable et ne prend aucun argument.
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.noSlaved();
+}
+void loop(){
+ myRobot.run();
+}
+```
+
+### stop()
+***
+**Syntaxe**
+```
+myRobot.stop();
+```
+
+**Description**
+
+_stop()_ permet d'arrêter le déplacement de _myRobot_. La fonction ne renvoie aucune variable et ne prend aucun argument.
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.stop();
+}
+void loop(){
+ myRobot.run();
+}
+```
+
+### translate()
+***
+**Syntaxe**
+```
+myRobot.translate(Xt,Yt); //Only for omnidirectional robot
+myRobot.translate(distance);
+```
+
+**Description**
+
+_translate()_ permet translater _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction _slaved()_). La fonction ne renvoie aucune variable et prend comme argument soit les coordonnées (_float_ en millimètre) du point d'arrivé (uniquement pour le mode omnidirectionel) soit la distance (_float_ en millimètre) à parcourir.
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+ myRobot.translate(500.,200.);
+}
+void loop(){
+ myRobot.run();
+}
+```
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(DIFFERENTIAL);
+ myRobot.slaved();
+ myRobot.translate(1000.);
+}
+void loop(){
+ myRobot.run();
+}
+```
+
+### turn()
+***
+**Syntaxe**
+```
+myRobot.turn(angle);
+```
+
+**Description**
+
+_turn()_ permet de tourner _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction _slaved()_). La fonction ne renvoie aucune variable et prend comme argument un _float_ traduisant la rotation en degré à effectuer.
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+ myRobot.turn(90.);
+}
+void loop(){
+ myRobot.run();
+}
+```
+
+### isActionDone()
+***
+**Syntaxe**
+```
+myRobot.isActionDone();
+```
+
+**Description**
+
+_isActionDone()_ permet de vérifier si _myRobot_ a finit une action/déplacement, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction _slaved()_). La fonction renvoie un booléen FALSE si _myRobot_ est en déplacement, TRUE sinon et ne prend aucun argument.
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+bool ok = FASLE;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+}
+void loop(){
+ myRobot.run();
+ ok = myRobot.isActionDone();
+}
+```
