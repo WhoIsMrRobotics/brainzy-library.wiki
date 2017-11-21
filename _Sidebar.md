@@ -1,21 +1,17 @@
-## [INTRO][home]
+## [INTRO](./Home)
 
 ## DOWNLOADS
 
-## [GETTING STARTED][start]
+## [GETTING STARTED](./Getting-started)
 
 ## HARDWARE SET-UP
 
-## [BRAINZY FUNCTIONS][ref]
-### [Setting functions][refsetfunc]
+## [BRAINZY FUNCTIONS](./Functions)
+### [Setting functions](./Setting-functions)
+### [Control functions](./Control-functions)
 
 ## FAQ
 
 ## LINKS
 
 ## LICENSE
-
-[home]: https://github.com/oleveque/BRAINZY/wiki/Home
-[start]: https://github.com/oleveque/BRAINZY/wiki/Getting-started
-[ref]: https://github.com/oleveque/BRAINZY/wiki/Functions
-[refsetfunc]: https://github.com/oleveque/BRAINZY/wiki/Setting-functions
