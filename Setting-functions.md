@@ -1,5 +1,7 @@
 # Setting functions
+
 Pour configurer votre BRAINZY Board et ajuster ses paramètres.
+
 * [setMode()](./Setting-functions#setmode)
 * [setWidth()](./Setting-functions#setwidth)
 * [getWidth()](./Setting-functions#getwidth)
