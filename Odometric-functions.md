@@ -48,6 +48,8 @@ myRobot.resetWheelAngularPositions();
 _resetWheelAngularPositions()_ permet de remettre à zéro la position angulaire des moteurs de _myRobot_.
 La fonction ne renvoie aucune variable et ne prend aucun argument.
 
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
+
 **Exemples**
 ```
 #include <BRAINZY.h>
@@ -72,6 +74,8 @@ myRobot.setPosition(X,Y,R);
 
 _setPosition()_ permet de redéfinir la position de _myRobot_. La fonction ne renvoie aucune variable et prend en arguments 3 _float_, les positions en _X_ et _Y_ (en millimètre) et l'angle _R_ (en degré).
 
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
+
 **Exemples**
 ```
 #include <BRAINZY.h>
@@ -95,6 +99,8 @@ myRobot.getPosition(&X,&Y,&R);
 **Description**
 
 _getPosition()_ permet de récupérer la position de _myRobot_. La fonction ne renvoie aucune variable et prend en arguments 3 pointeurs de _float_.
+
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
 ```
@@ -121,6 +127,8 @@ myRobot.getXPosition();
 
 _getXPosition()_ permet de récupérer la position selon l'axe X de _myRobot_. La fonction renvoie un _float_ image de la position selon l'axe X en millimètre et ne prend aucun argument.
 
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
+
 **Exemples**
 ```
 #include <BRAINZY.h>
@@ -146,6 +154,8 @@ myRobot.getYPosition();
 
 _getYPosition()_ permet de récupérer la position selon l'axe Y de _myRobot_. La fonction renvoie un _float_ image de la position selon l'axe Y en millimètre et ne prend aucun argument.
 
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
+
 **Exemples**
 ```
 #include <BRAINZY.h>
@@ -170,6 +180,8 @@ myRobot.getAngularPosition();
 **Description**
 
 _getAngularPosition()_ permet de récupérer la position angulaire de _myRobot_. La fonction renvoie un _float_ image de la position angulaire en degré et ne prend aucun argument.
+
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
 ```
