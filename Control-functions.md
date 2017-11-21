@@ -220,3 +220,20 @@ void loop(){
  ok = myRobot.isActionDone();
 }
 ```
+
+### readOrder()
+***
+**Syntaxe**
+```
+myRobot.readOrder(&hardwareSerial);
+myRobot.readOrder(&file);
+```
+
+**Description**
+
+Coming soon...
+
+**Exemples**
+```
+Coming soon...
+```
