@@ -1,5 +1,7 @@
 # Control functions
+
 Pour déplacer votre robot.
+
 * [motorWrite()](./Control-functions#motorwrite)
 * [setSpeed()](./Control-functions#setspeed)
 * [slaved()](./Control-functions#slaved)
