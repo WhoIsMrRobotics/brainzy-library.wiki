@@ -1,6 +1,6 @@
 ### setMode()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.setMode(modeid);
 ```
@@ -10,7 +10,7 @@ myRobot.setMode(modeid);
 _setMode()_ permet de préciser le mode de déplacement de _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée l'une des variables _DIFFERENTIAL_ ou _OMNIDIRECTIONAL_.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 void setup(){
@@ -20,7 +20,7 @@ void setup(){
 
 ### setWidth()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.setWidth(w);
 ```
@@ -30,7 +30,7 @@ myRobot.setWidth(w);
 _setWidth()_ permet de redéfinir le diamètre (grandeur géométrique) de _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une longueur géométrique en millimètre.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 void setup(){
@@ -47,7 +47,7 @@ void setup(){
 
 ### getWidth()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.getWidth();
 ```
@@ -57,7 +57,7 @@ myRobot.getWidth();
 _getWidth()_ permet de récupérer le diamètre (grandeur géométrique) de _myRobot_.
 La fonction renvoie un _float_ traduisant une longueur géométrique en millimètre et ne prend aucun argument en entrée.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 float diameter = 0.;
@@ -68,7 +68,7 @@ void setup(){
 
 ### setDiameterWheel()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.setDiameterWheel(d);
 ```
@@ -78,7 +78,7 @@ myRobot.setDiameterWheel(d);
 _setDiameterWheel()_ permet de redéfinir le diamètre (grandeur géométrique) des roues de _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une longueur géométrique en millimètre.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 void setup(){
@@ -95,7 +95,7 @@ void setup(){
 
 ### getDiameterWheel()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.getDiameterWheel();
 ```
@@ -105,7 +105,7 @@ myRobot.getDiameterWheel();
 _getDiameterWheel()_ permet de récupérer le diamètre (grandeur géométrique) des roues de _myRobot_.
 La fonction renvoie un _float_ traduisant une longueur géométrique en millimètre et ne prend aucun argument en entrée.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 float diameter = 0.;
@@ -116,7 +116,7 @@ void setup(){
 
 ### setMaxTranslationVelocity()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.setMaxTranslationVelocity(v)
 ```
@@ -126,7 +126,7 @@ myRobot.setMaxTranslationVelocity(v)
 _setMaxTranslationVelocity()_ permet de redéfinir la vitesse de translation de _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une vitesse (unité à définir).
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 void setup(){
@@ -143,7 +143,7 @@ void setup(){
 
 ### getMaxTranslationVelocity()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.getMaxTranslationVelocity();
 ```
@@ -153,7 +153,7 @@ myRobot.getMaxTranslationVelocity();
 _getMaxTranslationVelocity()_ permet de récupérer la vitesse de translation de _myRobot_.
 La fonction renvoie un _float_ traduisant une vitesse (unité à définir) et ne prend aucun argument en entrée.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 float speed = 0.;
@@ -164,7 +164,7 @@ void setup(){
 
 ### setMaxRotationVelocity()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.setMaxRotationVelocity(v)
 ```
@@ -174,7 +174,7 @@ myRobot.setMaxRotationVelocity(v)
 _setMaxRotationVelocity()_ permet de redéfinir la vitesse de rotation de _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une vitesse de rotation (unité à définir).
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 void setup(){
@@ -191,7 +191,7 @@ void setup(){
 
 ### getMaxRotationVelocity()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.getMaxRotationVelocity();
 ```
@@ -201,7 +201,7 @@ myRobot.getMaxRotationVelocity();
 _getMaxRotationVelocity()_ permet de récupérer la vitesse de rotation de _myRobot_.
 La fonction renvoie un _float_ traduisant une vitesse de rotation (unité à définir) et ne prend aucun argument en entrée.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 float speed = 0.;
@@ -212,7 +212,7 @@ void setup(){
 
 ### setTranslationAcceleration()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.setTranslationAcceleration(v)
 ```
@@ -222,7 +222,7 @@ myRobot.setTranslationAcceleration(v)
 _setTranslationAcceleration()_ permet de redéfinir l'accélération en translation de _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une accélération (unité à définir).
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 void setup(){
@@ -239,7 +239,7 @@ void setup(){
 
 ### getTranslationAcceleration()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.getTranslationAcceleration();
 ```
@@ -249,7 +249,7 @@ myRobot.getTranslationAcceleration();
 _getTranslationAcceleration()_ permet de récupérer l'accélération en translation de _myRobot_.
 La fonction renvoie un _float_ traduisant une accélération (unité à définir) et ne prend aucun argument en entrée.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 float acc = 0.;
@@ -260,7 +260,7 @@ void setup(){
 
 ### setRotationAcceleration()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.setRotationAcceleration(v)
 ```
@@ -270,7 +270,7 @@ myRobot.setRotationAcceleration(v)
 _setRotationAcceleration()_ permet de redéfinir la accélération en rotation de _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une accélération (unité à définir).
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 void setup(){
@@ -287,7 +287,7 @@ void setup(){
 
 ### getRotationAcceleration()
 ***
-**Syntax**
+**Syntaxe**
 ```
 myRobot.getRotationAcceleration();
 ```
@@ -297,7 +297,7 @@ myRobot.getRotationAcceleration();
 _getRotationAcceleration()_ permet de récupérer l'accélération en rotation de _myRobot_.
 La fonction renvoie un _float_ traduisant une accélération (unité à définir) et ne prend aucun argument en entrée.
 
-**Examples**
+**Exemples**
 ```
 BRAINZY myRobot;
 float acc = 0.;
@@ -306,34 +306,61 @@ void setup(){
 }
 ```
 
-### function()
+### attachMotors()
 ***
-**Syntax**
+**Syntaxe**
 ```
-blabla
+myRobot.attachMotors(leftmotor1,leftmotor2,rightmotor1,rightmotor2);
+myRobot.attachMotors(leftmotor1,leftmotor2,rightmotor1,rightmotor2,frontmotor1,frontmotor2);
 ```
 
 **Description**
 
-blabla
+_attachMotors()_ permet de définir les pins de sortie des moteurs de _myRobot_. Cette fonction est utilisée par la fonction _setMode()_. Il est important de noter que les pins associés aux connecteurs moteurs de la BRAINZY Board sont disponibles à l'aide des variables suivantes : _MOT1_1_, _MOT1_2_, _MOT2_1_, _MOT2_2_, _MOT3_1_, _MOT3_2_.
 
-**Examples**
+**Exemples**
 ```
-blabla
+BRAINZY myRobot;
+void setup(){
+ myRobot.attachMotors(MOT1_1,MOT1_2,MOT2_1,MOT2_2,MOT3_1,MOT3_2);
+}
 ```
 
-### function()
+### attachEncoders()
 ***
-**Syntax**
+**Syntaxe**
 ```
-blabla
+myRobot.attachEncoders(leftencoderA,leftencoderB,rightencoderA,rightencoderB);
+myRobot.attachEncoders(leftencoderA,leftencoderB,rightencoderA,rightencoderB,frontencoderA,frontencoderB);
 ```
 
 **Description**
 
-blabla
+_attachEncoders()_ permet de définir les pins d'entrée des codeurs incrémentaux de _myRobot_. Cette fonction est utilisée par la fonction _setMode()_. Il est important de noter que les pins associés aux connecteurs codeurs de la BRAINZY Board sont disponibles à l'aide des variables suivantes : _ENC1_A_, _ENC1_B_, _ENC2_A_, _ENC2_B_, _ENC3_A_, _ENC3_B_.
 
-**Examples**
+**Exemples**
 ```
-blabla
+BRAINZY myRobot;
+void setup(){
+ myRobot.attachEncoders(ENC1_A, ENC1_B, ENC2_A, ENC2_B, ENC3_A, ENC3_B);
+}
+```
+
+### attachBattery()
+***
+**Syntaxe**
+```
+myRobot.attachBattery(firstcell,secondcell,thirdcell);
+```
+
+**Description**
+
+_attachBattery()_ permet de définir les pins d'entrée des cellules de la batterie de _myRobot_. Cette fonction est utilisée par la fonction _setMode()_. Il est important de noter que les pins associés aux connecteurs batterie de la BRAINZY Board sont disponibles à l'aide des variables suivantes : _BATT1_, _BATT2_, _BATT3_.
+
+**Exemples**
+```
+BRAINZY myRobot;
+void setup(){
+ myRobot.attachBattery(BATT1, BATT2, BATT3);
+}
 ```
