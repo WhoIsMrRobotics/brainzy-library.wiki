@@ -17,6 +17,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+void loop(){}
 ```
 
 ### setWidth()
@@ -38,6 +39,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.setWidth(250.);
 }
+void loop(){}
 ```
 ```
 #include <BRAINZY.h>
@@ -46,6 +48,7 @@ float diameter = 250.;
 void setup(){
  myRobot.setWidth(diameter);
 }
+void loop(){}
 ```
 
 ### getWidth()
@@ -68,6 +71,7 @@ float diameter = 0.;
 void setup(){
  diameter = myRobot.getWidth();
 }
+void loop(){}
 ```
 
 ### setDiameterWheel()
@@ -89,6 +93,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.setDiameterWheel(60.);
 }
+void loop(){}
 ```
 ```
 #include <BRAINZY.h>
@@ -97,6 +102,7 @@ float diameter = 60.;
 void setup(){
  myRobot.setDiameterWheel(diameter);
 }
+void loop(){}
 ```
 
 ### getDiameterWheel()
@@ -119,6 +125,7 @@ float diameter = 0.;
 void setup(){
  diameter = myRobot.getDiameterWheel();
 }
+void loop(){}
 ```
 
 ### setMaxTranslationVelocity()
@@ -140,6 +147,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.setMaxTranslationVelocity(0.5);
 }
+void loop(){}
 ```
 ```
 #include <BRAINZY.h>
@@ -148,6 +156,7 @@ float speed = 0.5;
 void setup(){
  myRobot.setMaxTranslationVelocity(speed);
 }
+void loop(){}
 ```
 
 ### getMaxTranslationVelocity()
@@ -170,6 +179,7 @@ float speed = 0.;
 void setup(){
  speed = myRobot.getMaxTranslationVelocity();
 }
+void loop(){}
 ```
 
 ### setMaxRotationVelocity()
@@ -191,6 +201,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.setMaxRotationVelocity(0.15);
 }
+void loop(){}
 ```
 ```
 #include <BRAINZY.h>
@@ -199,6 +210,7 @@ float speed = 0.15;
 void setup(){
  myRobot.setMaxRotationVelocity(speed);
 }
+void loop(){}
 ```
 
 ### getMaxRotationVelocity()
@@ -221,6 +233,7 @@ float speed = 0.;
 void setup(){
  speed = myRobot.getMaxRotationVelocity();
 }
+void loop(){}
 ```
 
 ### setTranslationAcceleration()
@@ -242,6 +255,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.setTranslationAcceleration(0.00025);
 }
+void loop(){}
 ```
 ```
 #include <BRAINZY.h>
@@ -250,6 +264,7 @@ float acc = 0.00025;
 void setup(){
  myRobot.setTranslationAcceleration(acc);
 }
+void loop(){}
 ```
 
 ### getTranslationAcceleration()
@@ -272,6 +287,7 @@ float acc = 0.;
 void setup(){
  acc = myRobot.getMaxTranslationVelocity();
 }
+void loop(){}
 ```
 
 ### setRotationAcceleration()
@@ -293,6 +309,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.setRotationAcceleration(0.00015);
 }
+void loop(){}
 ```
 ```
 #include <BRAINZY.h>
@@ -301,6 +318,7 @@ float speed = 0.00015;
 void setup(){
  myRobot.setRotationAcceleration(speed);
 }
+void loop(){}
 ```
 
 ### getRotationAcceleration()
@@ -323,6 +341,7 @@ float acc = 0.;
 void setup(){
  acc = myRobot.getRotationAcceleration();
 }
+void loop(){}
 ```
 
 ### attachMotors()
@@ -344,6 +363,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.attachMotors(MOT1_1,MOT1_2,MOT2_1,MOT2_2,MOT3_1,MOT3_2);
 }
+void loop(){}
 ```
 
 ### attachEncoders()
@@ -365,6 +385,7 @@ BRAINZY myRobot;
 void setup(){
  myRobot.attachEncoders(ENC1_A, ENC1_B, ENC2_A, ENC2_B, ENC3_A, ENC3_B);
 }
+void loop(){}
 ```
 
 ### attachBattery()
@@ -385,4 +406,5 @@ BRAINZY myRobot;
 void setup(){
  myRobot.attachBattery(BATT1, BATT2, BATT3);
 }
+void loop(){}
 ```
