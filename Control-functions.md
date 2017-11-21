@@ -12,9 +12,11 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée le rapp
 
 **Exemples**
 ```
+#include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.motorWrite(100,LEFTMOTOR);
 }
+void loop(){}
 ```
