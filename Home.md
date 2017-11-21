@@ -19,7 +19,7 @@ Vous y trouverez toutes les informations nécessaires pour mettre en oeuvre votr
 * [Setting functions](./Setting-functions)
 * [Control functions](./Control-functions)
 * [Odometric functions](./Odometric-functions)
-* Autres
+* [Autres](./Other-functions)
 
 **FAQ**
 
