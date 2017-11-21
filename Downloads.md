@@ -1,4 +1,4 @@
-# Getting started
+# Downloads & installations
 Coming soon
 
 ## 1st step : Install Arduino IDE
