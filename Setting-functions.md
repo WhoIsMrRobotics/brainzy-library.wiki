@@ -137,7 +137,7 @@ myRobot.setMaxTranslationVelocity(v)
 
 **Description**
 
-_setMaxTranslationVelocity()_ permet de redéfinir la vitesse de translation de _myRobot_.
+_setMaxTranslationVelocity()_ permet de redéfinir la vitesse max de translation que peut atteindre _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée un _float_ traduisant une vitesse (unité à définir).
 
 **Exemples**
@@ -168,7 +168,7 @@ myRobot.getMaxTranslationVelocity();
 
 **Description**
 
-_getMaxTranslationVelocity()_ permet de récupérer la vitesse de translation de _myRobot_.
+_getMaxTranslationVelocity()_ permet de récupérer la vitesse max de translation que peut atteindre _myRobot_.
 La fonction renvoie un _float_ traduisant une vitesse (unité à définir) et ne prend aucun argument en entrée.
 
 **Exemples**
