@@ -19,8 +19,10 @@ Pour configurer votre BRAINZY Board et ajuster ses paramètres.
 * [attachEncoders()](./Setting-functions#attachencoders)
 * [attachBattery()](./Setting-functions#attachbattery)
 
-### setMode()
 ***
+
+### setMode()
+
 **Syntaxe**
 ```
 myRobot.setMode(modeid);
@@ -41,8 +43,10 @@ void setup(){
 void loop(){}
 ```
 
-### setWidth()
 ***
+
+### setWidth()
+
 **Syntaxe**
 ```
 myRobot.setWidth(w);
@@ -72,8 +76,10 @@ void setup(){
 void loop(){}
 ```
 
-### getWidth()
 ***
+
+### getWidth()
+
 **Syntaxe**
 ```
 myRobot.getWidth();
@@ -95,8 +101,10 @@ void setup(){
 void loop(){}
 ```
 
-### setDiameterWheel()
 ***
+
+### setDiameterWheel()
+
 **Syntaxe**
 ```
 myRobot.setDiameterWheel(d);
@@ -126,8 +134,10 @@ void setup(){
 void loop(){}
 ```
 
-### getDiameterWheel()
 ***
+
+### getDiameterWheel()
+
 **Syntaxe**
 ```
 myRobot.getDiameterWheel();
@@ -149,8 +159,10 @@ void setup(){
 void loop(){}
 ```
 
-### setMaxTranslationVelocity()
 ***
+
+### setMaxTranslationVelocity()
+
 **Syntaxe**
 ```
 myRobot.setMaxTranslationVelocity(v)
@@ -180,8 +192,10 @@ void setup(){
 void loop(){}
 ```
 
-### getMaxTranslationVelocity()
 ***
+
+### getMaxTranslationVelocity()
+
 **Syntaxe**
 ```
 myRobot.getMaxTranslationVelocity();
@@ -203,8 +217,10 @@ void setup(){
 void loop(){}
 ```
 
-### setMaxRotationVelocity()
 ***
+
+### setMaxRotationVelocity()
+
 **Syntaxe**
 ```
 myRobot.setMaxRotationVelocity(v)
@@ -234,8 +250,10 @@ void setup(){
 void loop(){}
 ```
 
-### getMaxRotationVelocity()
 ***
+
+### getMaxRotationVelocity()
+
 **Syntaxe**
 ```
 myRobot.getMaxRotationVelocity();
@@ -257,8 +275,10 @@ void setup(){
 void loop(){}
 ```
 
-### setTranslationAcceleration()
 ***
+
+### setTranslationAcceleration()
+
 **Syntaxe**
 ```
 myRobot.setTranslationAcceleration(v)
@@ -288,8 +308,10 @@ void setup(){
 void loop(){}
 ```
 
-### getTranslationAcceleration()
 ***
+
+### getTranslationAcceleration()
+
 **Syntaxe**
 ```
 myRobot.getTranslationAcceleration();
@@ -311,8 +333,10 @@ void setup(){
 void loop(){}
 ```
 
-### setRotationAcceleration()
 ***
+
+### setRotationAcceleration()
+
 **Syntaxe**
 ```
 myRobot.setRotationAcceleration(v)
@@ -342,8 +366,10 @@ void setup(){
 void loop(){}
 ```
 
-### getRotationAcceleration()
 ***
+
+### getRotationAcceleration()
+
 **Syntaxe**
 ```
 myRobot.getRotationAcceleration();
@@ -365,8 +391,10 @@ void setup(){
 void loop(){}
 ```
 
-### attachMotors()
 ***
+
+### attachMotors()
+
 **Syntaxe**
 ```
 myRobot.attachMotors(leftmotor1,leftmotor2,rightmotor1,rightmotor2); //For differential robot
@@ -387,8 +415,10 @@ void setup(){
 void loop(){}
 ```
 
-### attachEncoders()
 ***
+
+### attachEncoders()
+
 **Syntaxe**
 ```
 myRobot.attachEncoders(leftencoderA,leftencoderB,rightencoderA,rightencoderB); //For differential robot
@@ -409,8 +439,10 @@ void setup(){
 void loop(){}
 ```
 
-### attachBattery()
 ***
+
+### attachBattery()
+
 **Syntaxe**
 ```
 myRobot.attachBattery(firstcell,secondcell,thirdcell);
