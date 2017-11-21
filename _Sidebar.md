@@ -12,7 +12,7 @@
 ## [BRAINZY FUNCTIONS](./Functions)
 ### [Setting functions](./Setting-functions)
 ### [Control functions](./Control-functions)
-### Odometric functions
+### [Odometric functions](./Odometric-functions)
 ### Autres
 
 ## FAQ
