@@ -44,3 +44,51 @@ void loop(){
  voltage = myRobot.getVoltage(FIRSTCELL);
 }
 ```
+
+### blink()
+***
+**Syntaxe**
+```
+myRobot.blink();
+```
+
+**Description**
+
+Coming soon...
+
+**Exemples**
+```
+Coming soon...
+```
+
+### noBlink()
+***
+**Syntaxe**
+```
+myRobot.noBlink();
+```
+
+**Description**
+
+Coming soon...
+
+**Exemples**
+```
+Coming soon...
+```
+
+### run()
+***
+**Syntaxe**
+```
+myRobot.run();
+```
+
+**Description**
+
+Coming soon...
+
+**Exemples**
+```
+Coming soon...
+```
