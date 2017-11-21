@@ -2,7 +2,7 @@
 La classe BRAINZY présente de nombreuses fonctions permettant de simplifier la programmation de votre BRAINZY Board.
 
 **Setting functions**
-* [setMode()](./wiki/Setting-functions#setmode)
+* [setMode()](./Setting-functions#setmode)
 * setWidth()
 * getWidth()
 * setDiameterWheel()
