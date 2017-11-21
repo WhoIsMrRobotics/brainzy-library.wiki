@@ -16,4 +16,4 @@
 
 ## LINKS
 
-## LICENSE
+## [LICENSE](./License)
