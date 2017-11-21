@@ -1,11 +1,11 @@
 ## [INTRO](./Home)
 
-## DOWNLOADS & INSTALLATIONS
+## [DOWNLOADS & INSTALLATIONS](./downloads--installations)
 ### Arduino IDE
 ### Teensyduino
 ### BRAINZY Library
 
-## [GETTING STARTED](./Getting-started)
+## GETTING STARTED
 
 ## HARDWARE SET-UP
 
