@@ -10,8 +10,10 @@ Pour connaître la position de votre robot.
 * [getYPosition()](./Odometric-functions#getyposition)
 * [getAngularPosition()](./Odometric-functions#getangularposition)
 
-### getWheelAngularPosition()
 ***
+
+### getWheelAngularPosition()
+
 **Syntaxe**
 ```
 myRobot.getWheelAngularPosition(motorid);
@@ -38,8 +40,10 @@ void loop(){
 }
 ```
 
-### resetWheelAngularPositions()
 ***
+
+### resetWheelAngularPositions()
+
 **Syntaxe**
 ```
 myRobot.resetWheelAngularPositions();
@@ -65,8 +69,10 @@ void loop(){
 }
 ```
 
-### setPosition()
 ***
+
+### setPosition()
+
 **Syntaxe**
 ```
 myRobot.setPosition(X,Y,R);
@@ -91,8 +97,10 @@ void loop(){
 }
 ```
 
-### getPosition()
 ***
+
+### getPosition()
+
 **Syntaxe**
 ```
 myRobot.getPosition(&X,&Y,&R);
@@ -118,8 +126,10 @@ void loop(){
 }
 ```
 
-### getXPosition()
 ***
+
+### getXPosition()
+
 **Syntaxe**
 ```
 myRobot.getXPosition();
@@ -145,8 +155,10 @@ void loop(){
 }
 ```
 
-### getYPosition()
 ***
+
+### getYPosition()
+
 **Syntaxe**
 ```
 myRobot.getYPosition();
@@ -172,8 +184,10 @@ void loop(){
 }
 ```
 
-### getAngularPosition()
 ***
+
+### getAngularPosition()
+
 **Syntaxe**
 ```
 myRobot.getAngularPosition();
