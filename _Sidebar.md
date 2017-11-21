@@ -1,6 +1,9 @@
 ## [INTRO](./Home)
 
-## DOWNLOADS
+## DOWNLOADS & INSTALLATIONS
+### Arduino IDE
+### Teensyduino
+### BRAINZY Library
 
 ## [GETTING STARTED](./Getting-started)
 
