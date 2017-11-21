@@ -49,16 +49,26 @@ void loop(){
 ***
 **Syntaxe**
 ```
-myRobot.blink();
+myRobot.blink(duration);
 ```
 
 **Description**
 
-Coming soon...
+_blink()_ permet de faire clignoter la led présente sur la BRAINZY Board (identifié par le pin _LED_ONBOARD_). La fonction ne renvoie aucune variable et prend comme un argument la période _duration_ (_unsigned long_ en milliseconde) de clignotement.
+
+Pour utiliser cette fonction, la fonction _run()_ doit être présente dans la loop.
 
 **Exemples**
 ```
-Coming soon...
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(DIFFERENTIAL);
+ myRobot.blink(1000);
+}
+void loop(){
+ myRobot.run();
+}
 ```
 
 ### noBlink()
@@ -70,11 +80,21 @@ myRobot.noBlink();
 
 **Description**
 
-Coming soon...
+_noBlink()_ permet d'arrêter le clignotement de la led présente sur la BRAINZY Board (identifié par le pin _LED_ONBOARD_). La fonction ne renvoie aucune variable et ne prend aucun argument.
+
+Pour utiliser cette fonction, la fonction _run()_ doit être présente dans la loop.
 
 **Exemples**
 ```
-Coming soon...
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(DIFFERENTIAL);
+ myRobot.noBlink();
+}
+void loop(){
+ myRobot.run();
+}
 ```
 
 ### run()
