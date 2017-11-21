@@ -8,7 +8,7 @@ Pour déplacer votre robot.
 * [translate()](./Control-functions#translate)
 * [turn()](./Control-functions#turn)
 * [isActionDone()](./Control-functions#isactiondone)
-* readOrders()
+* [readOrders()](./Control-functions#readorders)
 
 ### setMode()
 ***
