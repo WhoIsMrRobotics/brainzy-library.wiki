@@ -12,8 +12,10 @@ Pour déplacer votre robot.
 * [isActionDone()](./Control-functions#isactiondone)
 * [readOrders()](./Control-functions#readorders)
 
-### setMode()
 ***
+
+### setMode()
+
 **Syntaxe**
 ```
 myRobot.motorWrite(velocity, motorid);
@@ -37,8 +39,10 @@ void setup(){
 void loop(){}
 ```
 
-### setSpeed()
 ***
+
+### setSpeed()
+
 **Syntaxe**
 ```
 myRobot.setSpeed(translationvelocity,angularvelocity); //For differential robot
@@ -62,8 +66,10 @@ void setup(){
 void loop(){}
 ```
 
-### slaved()
 ***
+
+### slaved()
+
 **Syntaxe**
 ```
 myRobot.slaved();
@@ -86,8 +92,10 @@ void loop(){
 }
 ```
 
-### slaved()
 ***
+
+### slaved()
+
 **Syntaxe**
 ```
 myRobot.noSlaved();
@@ -110,8 +118,10 @@ void loop(){
 }
 ```
 
-### stop()
 ***
+
+### stop()
+
 **Syntaxe**
 ```
 myRobot.stop();
@@ -134,8 +144,10 @@ void loop(){
 }
 ```
 
-### translate()
 ***
+
+### translate()
+
 **Syntaxe**
 ```
 myRobot.translate(Xt,Yt); //Only for omnidirectional robot
@@ -172,8 +184,10 @@ void loop(){
 }
 ```
 
-### turn()
 ***
+
+### turn()
+
 **Syntaxe**
 ```
 myRobot.turn(angle);
@@ -197,8 +211,10 @@ void loop(){
 }
 ```
 
-### isActionDone()
 ***
+
+### isActionDone()
+
 **Syntaxe**
 ```
 myRobot.isActionDone();
@@ -223,8 +239,10 @@ void loop(){
 }
 ```
 
-### readOrders()
 ***
+
+### readOrders()
+
 **Syntaxe**
 ```
 myRobot.readOrders(hardwareSerial);
