@@ -1,3 +1,15 @@
+# Control functions
+Pour déplacer votre robot.
+* [motorWrite()](./Control-functions#motorwrite)
+* [setSpeed()](./Control-functions#setspeed)
+* [slaved()](./Control-functions#slaved)
+* [noSlaved()](./Control-functions#noslaved)
+* [stop()](./Control-functions#stop)
+* [translate()](./Control-functions#translate)
+* [turn()](./Control-functions#turn)
+* [isActionDone()](./Control-functions#isactiondone)
+* readOrders()
+
 ### setMode()
 ***
 **Syntaxe**
