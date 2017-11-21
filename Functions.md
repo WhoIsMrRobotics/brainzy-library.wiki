@@ -25,12 +25,12 @@ Pour configurer votre BRAINZY Board et ajuster ses paramètres.
 Pour déplacer votre robot.
 * [motorWrite()](./Control-functions#motorwrite)
 * [setSpeed()](./Control-functions#setspeed)
-* slaved()
-* noSlaved()
-* stop()
-* translate()
-* turn()
-* isActionDone()
+* [slaved()](./Control-functions#slaved)
+* [noSlaved()](./Control-functions#noslaved)
+* [stop()](./Control-functions#stop)
+* [translate()](./Control-functions#translate)
+* [turn()](./Control-functions#turn)
+* [isActionDone()](./Control-functions#isactiondone)
 * readOrders()
 
 ### Odometric functions
