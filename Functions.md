@@ -23,8 +23,8 @@ Pour configurer votre BRAINZY Board et ajuster ses paramètres.
 
 ### Control functions
 Pour déplacer votre robot.
-* motorWrite()
-* setSpeed()
+* [motorWrite()](./Control-functions#motorwrite)
+* [setSpeed()](./Control-functions#setspeed)
 * slaved()
 * noSlaved()
 * stop()
