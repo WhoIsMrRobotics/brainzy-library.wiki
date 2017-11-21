@@ -7,7 +7,7 @@
 ## HARDWARE SET-UP
 
 ## [BRAINZY FUNCTIONS][ref]
-### [Setting function][refsetfunc]
+### [Setting functions][refsetfunc]
 
 ## FAQ
 
