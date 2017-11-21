@@ -1,4 +1,4 @@
-### Autres
+### Other functions
 * [getVoltage()](./Other-functions#getvoltage)
 * [blink()](./Other-functions#blink)
 * [noBlink()](./Other-functions#noblink)
