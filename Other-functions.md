@@ -17,7 +17,7 @@ myRobot.getVoltage(cellid);
 _getVoltage()_ permet de récupérer la tension de la batterie de _myRobot_.
 La fonction renvoie un _float_, tension en volt, et peut prend comme argument l'identifiant _cellid_ d'une cellule de la batterie : _FIRSTCELL_, _SECONDCELL_, _THIRDCELL_. Si cet argument est saisi, la tension sera celle de la cellule sélectionnée dans la cas contraire il s'agira de la tension totale de la batterie.
 
-Pour utiliser cette fonction, la fonction _run()_ doit être présente dans la loop.
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
 ```
@@ -56,7 +56,7 @@ myRobot.blink(duration);
 
 _blink()_ permet de faire clignoter la led présente sur la BRAINZY Board (identifiée par le pin _LED_ONBOARD_). La fonction ne renvoie aucune variable et prend comme un argument la période _duration_ (_unsigned long_ en milliseconde) de clignotement.
 
-Pour utiliser cette fonction, la fonction _run()_ doit être présente dans la loop.
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
 ```
@@ -82,7 +82,7 @@ myRobot.noBlink();
 
 _noBlink()_ permet d'arrêter le clignotement de la led présente sur la BRAINZY Board (identifiée par le pin _LED_ONBOARD_) si la fonction _blink()_ a été appelée. La fonction ne renvoie aucune variable et ne prend aucun argument.
 
-Pour utiliser cette fonction, la fonction _run()_ doit être présente dans la loop.
+Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
 ```
