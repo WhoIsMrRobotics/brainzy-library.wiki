@@ -16,6 +16,9 @@
 ### [Other functions](./Other-functions)
 
 ## [BRAINZY CONTANTS](./Constants)
+### [Maths constants](./Maths-constants)
+### [Identificator constants](./Identificator-constants)
+### [Pin name constants](./Pin-name-constants)
 
 ## FAQ
 
