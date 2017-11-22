@@ -21,7 +21,7 @@ Pour faciliter les calculs trigonométriques.
 * SECONDCELL
 * THIRDCELL
 
-### Pin names constants
+### Pin name constants
 
 Pour utiliser facilement les ports I/O de la BRAINZY Board.
 
