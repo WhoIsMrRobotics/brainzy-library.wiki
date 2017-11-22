@@ -15,6 +15,8 @@
 ### [Odometric functions](./Odometric-functions)
 ### [Other functions](./Other-functions)
 
+## [BRAINZY CONTANTS](./Constants)
+
 ## FAQ
 
 ## [LINKS](./Links)
