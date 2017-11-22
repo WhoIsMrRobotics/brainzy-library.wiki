@@ -6,9 +6,9 @@ La classe BRAINZY présente quelques constantes permettant de simplifier la prog
 
 Pour faciliter les calculs trigonométriques.
 
-* _PI
-* _2PI_3
-* _4PI_3
+* [_PI](./Maths-constants#_pi)
+* [_2PI_3](./Maths-constants#_2pi_3)
+* [_4PI_3](./Maths-constants#_4pi_3)
 
 ### Identificator constants
 
