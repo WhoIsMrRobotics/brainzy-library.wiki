@@ -7,8 +7,8 @@ Pour déplacer votre robot.
 * [slaved()](./Control-functions#slaved)
 * [noSlaved()](./Control-functions#noslaved)
 * [stop()](./Control-functions#stop)
-* [translate()](./Control-functions#translate)
 * [goTo()](./Control-functions#goto)
+* [translate()](./Control-functions#translate)
 * [turn()](./Control-functions#turn)
 * [isActionDone()](./Control-functions#isactiondone)
 * [readOrders()](./Control-functions#readorders)
@@ -147,17 +147,44 @@ void loop(){
 
 ***
 
-### translate()
+### goTo()
 
 **Syntaxe**
 ```
-myRobot.translate(Xt,Yt); //Only for omnidirectional robot
-myRobot.translate(distance);
+myRobot.goTo(Xt,Yt); //Only for omnidirectional robot
 ```
 
 **Description**
 
-_translate()_ permet translater _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme argument soit les coordonnées (_float_ en millimètre) du point d'arrivé (uniquement pour le mode omnidirectionel) soit la distance (_float_ en millimètre) à parcourir.
+_goTo()_ permet de translater _myRobot_ aux coordonnées (_Xt_,_Yt_), cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme argument les coordonnées du point d'arrivé (_float_ en millimètre).
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+ myRobot.goTo(500.,200.);
+}
+void loop(){
+ myRobot.run();
+}
+```
+
+***
+
+### translate()
+
+**Syntaxe**
+```
+myRobot.translate(distance,direction); //For omnidirectional robot
+myRobot.translate(distance); //For directional robot
+```
+
+**Description**
+
+_translate()_ permet de translater _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme argument la distance (_float_ en millimètre) à parcourir et la direction de déplacement. Ce dernier argument est facultatif (par défaut 0°) et concerne uniquement le mode omnidirectionel.
 
 **Exemples**
 ```
