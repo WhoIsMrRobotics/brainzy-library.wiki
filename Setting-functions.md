@@ -30,7 +30,7 @@ myRobot.setMode(modeid);
 
 **Description**
 
-_setMode()_ permet de préciser le mode de déplacement de _myRobot_.
+_setMode()_ permet de définir le mode de déplacement de _myRobot_.
 La fonction ne renvoie aucune variable et prend comme argument d'entrée l'une des variables _DIFFERENTIAL_ ou _OMNIDIRECTIONAL_.
 
 **Exemples**
