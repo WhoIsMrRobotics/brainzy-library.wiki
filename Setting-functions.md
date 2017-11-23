@@ -36,10 +36,13 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée l'une d
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+
 void loop(){}
 ```
 
@@ -60,19 +63,25 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setWidth(250.);
 }
+
 void loop(){}
 ```
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float diameter = 250.;
+
 void setup(){
  myRobot.setWidth(diameter);
 }
+
 void loop(){}
 ```
 
@@ -93,11 +102,14 @@ La fonction renvoie un _float_ traduisant une longueur géométrique en millimè
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float diameter = 0.;
+
 void setup(){
  diameter = myRobot.getWidth();
 }
+
 void loop(){}
 ```
 
@@ -118,19 +130,25 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setDiameterWheel(60.);
 }
+
 void loop(){}
 ```
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float diameter = 60.;
+
 void setup(){
  myRobot.setDiameterWheel(diameter);
 }
+
 void loop(){}
 ```
 
@@ -151,11 +169,14 @@ La fonction renvoie un _float_ traduisant une longueur géométrique en millimè
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float diameter = 0.;
+
 void setup(){
  diameter = myRobot.getDiameterWheel();
 }
+
 void loop(){}
 ```
 
@@ -176,19 +197,25 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMaxTranslationVelocity(0.5);
 }
+
 void loop(){}
 ```
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float speed = 0.5;
+
 void setup(){
  myRobot.setMaxTranslationVelocity(speed);
 }
+
 void loop(){}
 ```
 
@@ -209,11 +236,14 @@ La fonction renvoie un _float_ traduisant une vitesse (unité à définir) et ne
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float speed = 0.;
+
 void setup(){
  speed = myRobot.getMaxTranslationVelocity();
 }
+
 void loop(){}
 ```
 
@@ -234,19 +264,25 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMaxRotationVelocity(0.15);
 }
+
 void loop(){}
 ```
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float speed = 0.15;
+
 void setup(){
  myRobot.setMaxRotationVelocity(speed);
 }
+
 void loop(){}
 ```
 
@@ -267,11 +303,14 @@ La fonction renvoie un _float_ traduisant une vitesse de rotation (unité à dé
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float speed = 0.;
+
 void setup(){
  speed = myRobot.getMaxRotationVelocity();
 }
+
 void loop(){}
 ```
 
@@ -292,19 +331,25 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setTranslationAcceleration(0.00025);
 }
+
 void loop(){}
 ```
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 float acc = 0.00025;
 void setup(){
  myRobot.setTranslationAcceleration(acc);
 }
+
 void loop(){}
 ```
 
@@ -325,11 +370,14 @@ La fonction renvoie un _float_ traduisant une accélération (unité à définir
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float acc = 0.;
+
 void setup(){
  acc = myRobot.getMaxTranslationVelocity();
 }
+
 void loop(){}
 ```
 
@@ -350,19 +398,25 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée un _flo
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setRotationAcceleration(0.00015);
 }
+
 void loop(){}
 ```
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float speed = 0.00015;
+
 void setup(){
  myRobot.setRotationAcceleration(speed);
 }
+
 void loop(){}
 ```
 
@@ -383,11 +437,14 @@ La fonction renvoie un _float_ traduisant une accélération (unité à définir
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float acc = 0.;
+
 void setup(){
  acc = myRobot.getRotationAcceleration();
 }
+
 void loop(){}
 ```
 
@@ -408,10 +465,13 @@ _attachMotors()_ permet de définir les pins de sortie des moteurs de _myRobot_.
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.attachMotors(MOT1_1,MOT1_2,MOT2_1,MOT2_2,MOT3_1,MOT3_2);
 }
+
 void loop(){}
 ```
 
@@ -432,10 +492,13 @@ _attachEncoders()_ permet de définir les pins d'entrée des codeurs incrémenta
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.attachEncoders(ENC1_A, ENC1_B, ENC2_A, ENC2_B, ENC3_A, ENC3_B);
 }
+
 void loop(){}
 ```
 
@@ -455,9 +518,12 @@ _attachBattery()_ permet de définir les pins d'entrée des cellules de la batte
 **Exemples**
 ```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.attachBattery(BATT1, BATT2, BATT3);
 }
+
 void loop(){}
 ```
