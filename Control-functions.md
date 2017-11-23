@@ -8,6 +8,7 @@ Pour déplacer votre robot.
 * [noSlaved()](./Control-functions#noslaved)
 * [stop()](./Control-functions#stop)
 * [goTo()](./Control-functions#goto)
+* [turnTo()](./Control-functions#turnto)
 * [translate()](./Control-functions#translate)
 * [turn()](./Control-functions#turn)
 * [isActionDone()](./Control-functions#isactiondone)
@@ -175,6 +176,46 @@ void loop(){
 
 ***
 
+### turnTo()
+
+**Syntaxe**
+```
+myRobot.turnTo(angle,rounds);
+```
+
+**Description**
+
+_turnTo()_ permet un déplacement absolu en tournant _myRobot_.
+Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments un angle de rotation (_float_ en degré), cette angle doit être compris entre plus ou moins 360° et un nombre de tours (_unsigned int_).
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+ myRobot.turnTo(90.);
+}
+void loop(){
+ myRobot.run();
+}
+```
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+ myRobot.turnTo(10.,2);
+}
+void loop(){
+ myRobot.run();
+}
+```
+
+***
+
 ### translate()
 
 **Syntaxe**
@@ -208,46 +249,6 @@ void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.slaved();
  myRobot.translate(1000.);
-}
-void loop(){
- myRobot.run();
-}
-```
-
-***
-
-### turnTo()
-
-**Syntaxe**
-```
-myRobot.turnTo(angle,rounds);
-```
-
-**Description**
-
-_turnTo()_ permet un déplacement absolu en tournant _myRobot_.
-Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments un angle de rotation (_float_ en degré), cette angle doit être compris entre plus ou moins 360° et un nombre de tours (_unsigned int_).
-
-**Exemples**
-```
-#include <BRAINZY.h>
-BRAINZY myRobot;
-void setup(){
- myRobot.setMode(OMNIDIRECTIONAL);
- myRobot.slaved();
- myRobot.turnTo(90.);
-}
-void loop(){
- myRobot.run();
-}
-```
-```
-#include <BRAINZY.h>
-BRAINZY myRobot;
-void setup(){
- myRobot.setMode(OMNIDIRECTIONAL);
- myRobot.slaved();
- myRobot.turnTo(10.,2);
 }
 void loop(){
  myRobot.run();
