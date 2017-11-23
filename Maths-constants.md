@@ -11,7 +11,7 @@ Pour faciliter les calculs trigonométriques.
 ### _PI
 
 **Syntaxe**
-```
+```Arduino
 _PI
 ```
 
@@ -24,7 +24,7 @@ _PI représente le nombre Pi arrondi à ces 11 premières décimales. `_PI = 3.1
 ### _2PI_3
 
 **Syntaxe**
-```
+```Arduino
 _2PI_3
 ```
 
@@ -37,7 +37,7 @@ _2PI_3 représente le nombre (2*Pi)/3 arrondi à ces 11 premières décimales. `
 ### _4PI_3
 
 **Syntaxe**
-```
+```Arduino
 _4PI_3
 ```
 
