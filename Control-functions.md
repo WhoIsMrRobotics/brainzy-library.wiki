@@ -181,6 +181,7 @@ void loop(){
 
 **Syntaxe**
 ```
+myRobot.turnTo(angle);
 myRobot.turnTo(angle,rounds);
 ```
 
@@ -221,8 +222,8 @@ void loop(){
 
 **Syntaxe**
 ```
-myRobot.translate(distance,direction); //For omnidirectional robot
 myRobot.translate(distance); //For directional robot
+myRobot.translate(distance,direction); //For omnidirectional robot
 ```
 
 **Description**
@@ -262,6 +263,7 @@ void loop(){
 
 **Syntaxe**
 ```
+myRobot.turn(angle);
 myRobot.turn(angle,rounds);
 ```
 
