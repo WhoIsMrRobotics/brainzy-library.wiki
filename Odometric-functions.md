@@ -15,7 +15,7 @@ Pour connaître la position de votre robot.
 ### getWheelAngularPosition()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.getWheelAngularPosition(motorid);
 ```
 
@@ -27,13 +27,16 @@ La fonction renvoie un _float_, angle en degré, et prend comme argument l'ident
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float angle = 0.;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+
 void loop(){
  myRobot.run();
  angle = myRobot.getWheelAngularPosition(LEFTMOTOR);
@@ -45,7 +48,7 @@ void loop(){
 ### resetWheelAngularPositions()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.resetWheelAngularPositions();
 ```
 
@@ -57,13 +60,16 @@ La fonction ne renvoie aucune variable et ne prend aucun argument.
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.resetWheelAngularPositions();
 }
+
 void loop(){
  myRobot.run();
 }
@@ -74,7 +80,7 @@ void loop(){
 ### setPosition()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.setPosition(X,Y,R);
 ```
 
@@ -85,13 +91,16 @@ _setPosition()_ permet de redéfinir la position de _myRobot_. La fonction ne re
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.setPosition(10.,50.,90.);
 }
+
 void loop(){
  myRobot.run();
 }
@@ -102,7 +111,7 @@ void loop(){
 ### getPosition()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.getPosition(&X,&Y,&R);
 ```
 
@@ -113,14 +122,17 @@ _getPosition()_ permet de récupérer la position de _myRobot_. La fonction ne r
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float X,Y,R;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.getPosition(&X,&Y,&R);
 }
+
 void loop(){
  myRobot.run();
 }
@@ -131,7 +143,7 @@ void loop(){
 ### getXPosition()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.getXPosition();
 ```
 
@@ -142,13 +154,16 @@ _getXPosition()_ permet de récupérer la position selon l'axe X de _myRobot_. L
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float X = 0.;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+
 void loop(){
  myRobot.run();
  X = myRobot.getXPosition();
@@ -160,7 +175,7 @@ void loop(){
 ### getYPosition()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.getYPosition();
 ```
 
@@ -171,13 +186,16 @@ _getYPosition()_ permet de récupérer la position selon l'axe Y de _myRobot_. L
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float Y = 0.;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+
 void loop(){
  myRobot.run();
  Y = myRobot.getYPosition();
@@ -189,7 +207,7 @@ void loop(){
 ### getAngularPosition()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.getAngularPosition();
 ```
 
@@ -200,13 +218,16 @@ _getAngularPosition()_ permet de récupérer la position angulaire de _myRobot_.
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float R = 0.;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+
 void loop(){
  myRobot.run();
  R = myRobot.getAngularPosition();
