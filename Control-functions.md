@@ -20,7 +20,7 @@ Pour déplacer votre robot.
 ### setMode()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.motorWrite(velocity, motorid);
 ```
 
@@ -32,13 +32,16 @@ La fonction ne renvoie aucune variable et prend comme argument d'entrée le rapp
 Cette fonction est utiliser dans la fonction _setSpeed()_.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.motorWrite(100,LEFTMOTOR);
 }
+
 void loop(){}
 ```
 
@@ -47,7 +50,7 @@ void loop(){}
 ### setSpeed()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.setSpeed(angularvelocity,translationvelocity); //For differential robot
 myRobot.setSpeed(angularvelocity,xvelocity,yvelocity); //For omnidirectional robot
 ```
@@ -59,22 +62,28 @@ _setSpeed()_ permet de définir la vitesse de translation et rotation de _myRobo
 Cette fonction est utilisée dans les fonctions _stop()_, _translate()_, _turn()_, _turnTo()_, _goTo()_.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.setSpeed(0,100,200);
 }
+
 void loop(){}
 ```
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.setSpeed(100,0);
 }
+
 void loop(){}
 ```
 
@@ -83,7 +92,7 @@ void loop(){}
 ### slaved()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.slaved();
 ```
 
@@ -92,13 +101,16 @@ myRobot.slaved();
 _slaved()_ permet d'activer l'asservissement en position de la fonction _run()_. La fonction ne renvoie aucune variable et ne prend aucun argument.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
 }
+
 void loop(){
  myRobot.run();
 }
@@ -109,7 +121,7 @@ void loop(){
 ### slaved()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.noSlaved();
 ```
 
@@ -118,13 +130,16 @@ myRobot.noSlaved();
 _noSlaved()_ permet de désactiver l'asservissement en position de la fonction _run()_. La fonction ne renvoie aucune variable et ne prend aucun argument.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.noSlaved();
 }
+
 void loop(){
  myRobot.run();
 }
@@ -135,7 +150,7 @@ void loop(){
 ### stop()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.stop();
 ```
 
@@ -144,13 +159,16 @@ myRobot.stop();
 _stop()_ permet d'arrêter le déplacement de _myRobot_. La fonction ne renvoie aucune variable et ne prend aucun argument.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.stop();
 }
+
 void loop(){
  myRobot.run();
 }
@@ -161,7 +179,7 @@ void loop(){
 ### goTo()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.goTo(Xt,Yt); //Only for omnidirectional robot
 ```
 
@@ -171,14 +189,17 @@ _goTo()_ permet un déplacement absolu en translatant _myRobot_ aux coordonnées
 Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments les coordonnées du point d'arrivé (en millimètre - _float_).
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
  myRobot.goTo(500.,200.);
 }
+
 void loop(){
  myRobot.run();
 }
@@ -189,7 +210,7 @@ void loop(){
 ### turnTo()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.turnTo(angle);
 myRobot.turnTo(angle,rounds);
 ```
@@ -200,26 +221,32 @@ _turnTo()_ permet un déplacement absolu en tournant _myRobot_.
 Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments un angle de rotation (_float_ en degré), cette angle doit être compris entre plus ou moins 360° et un nombre de tours (_unsigned int_).
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
  myRobot.turnTo(90.);
 }
+
 void loop(){
  myRobot.run();
 }
 ```
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
  myRobot.turnTo(10.,2);
 }
+
 void loop(){
  myRobot.run();
 }
@@ -230,7 +257,7 @@ void loop(){
 ### translate()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.translate(distance); //For differentiel robot
 myRobot.translate(distance,direction); //For omnidirectional robot
 ```
@@ -241,26 +268,32 @@ _translate()_ permet un déplacement relatif en translatant _myRobot_.
 Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments la distance (_float_ en millimètre) à parcourir et la direction de déplacement. Ce dernier argument est facultatif (par défaut 0°) et concerne uniquement le mode omnidirectionel.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
  myRobot.translate(500.,200.);
 }
+
 void loop(){
  myRobot.run();
 }
 ```
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.slaved();
  myRobot.translate(1000.);
 }
+
 void loop(){
  myRobot.run();
 }
@@ -271,7 +304,7 @@ void loop(){
 ### turn()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.turn(angle);
 myRobot.turn(angle,rounds);
 ```
@@ -282,26 +315,32 @@ _turn()_ permet un déplacement relatif en tournant _myRobot_.
 Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments un angle de rotation (_float_ en degré), cette angle doit être compris entre plus ou moins 360° et un nombre de tours (_unsigned int_).
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
  myRobot.turn(90.);
 }
+
 void loop(){
  myRobot.run();
 }
 ```
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
  myRobot.turn(10.,2);
 }
+
 void loop(){
  myRobot.run();
 }
@@ -312,7 +351,7 @@ void loop(){
 ### isActionDone()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.isActionDone();
 ```
 
@@ -321,14 +360,17 @@ myRobot.isActionDone();
 _isActionDone()_ permet de vérifier si _myRobot_ a finit une action/déplacement, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction renvoie un booléen FALSE si _myRobot_ est en déplacement, TRUE sinon et ne prend aucun argument.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 bool ok = FASLE;
+
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
 }
+
 void loop(){
  myRobot.run();
  ok = myRobot.isActionDone();
@@ -340,7 +382,7 @@ void loop(){
 ### readOrders()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.readOrders(file);
 ```
 
@@ -360,19 +402,22 @@ Le tableau suivant présente les différentes instructions possible.
 | `C`           | Coordinates   | `C 0 0 180;` |
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 File myFile;
+
 void setup() {
-  SD.begin(BUILTIN_SDCARD);
   myRobot.setMode(OMNIDIRECTIONAL);
   myRobot.slaved();
+
+  SD.begin(BUILTIN_SDCARD);
   myFile = SD.open("namefile.txt", FILE_READ);
 }
 
 void loop() {
-	myRobot.run();
+  myRobot.run();
   myRobot.readOrders(myFile);
 }
 ```
