@@ -10,7 +10,7 @@
 ### getVoltage()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.getVoltage();
 myRobot.getVoltage(cellid);
 ```
@@ -23,25 +23,31 @@ La fonction renvoie un _float_, tension en volt, et peut prend comme argument l'
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float voltage = 0.;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+
 void loop(){
  myRobot.run();
  voltage = myRobot.getVoltage();
 }
 ```
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 float voltage = 0.;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+
 void loop(){
  myRobot.run();
  voltage = myRobot.getVoltage(FIRSTCELL);
@@ -53,7 +59,7 @@ void loop(){
 ### blink()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.blink(duration);
 ```
 
@@ -64,25 +70,31 @@ _blink()_ permet de faire clignoter la led présente sur la BRAINZY Board (ident
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.blink(1000);
 }
+
 void loop(){
  myRobot.run();
 }
 ```
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
 unsigned long duration = 1000;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.blink(duration);
 }
+
 void loop(){
  myRobot.run();
 }
@@ -93,7 +105,7 @@ void loop(){
 ### noBlink()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.noBlink();
 ```
 
@@ -104,13 +116,16 @@ _noBlink()_ permet d'arrêter le clignotement de la led présente sur la BRAINZY
 Pour utiliser cette fonction, la fonction _[run()](./Other-functions#run)_ doit être présente dans la loop.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
  myRobot.blink(1000);
 }
+
 void loop(){
  myRobot.run();
  myRobot.noBlink();
@@ -122,7 +137,7 @@ void loop(){
 ### run()
 
 **Syntaxe**
-```
+```Arduino
 myRobot.run();
 ```
 
@@ -131,12 +146,15 @@ myRobot.run();
 _run()_ est une fonction essentielle, elle assure l'execution des routines de _myRobot_. La fonction ne renvoie aucune variable et ne prend aucun argument et se place dans la _loop()_.
 
 **Exemples**
-```
+```Arduino
 #include <BRAINZY.h>
+
 BRAINZY myRobot;
+
 void setup(){
  myRobot.setMode(DIFFERENTIAL);
 }
+
 void loop(){
  myRobot.run();
 }
