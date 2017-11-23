@@ -2,6 +2,8 @@
 
 Blockly est un environnement de programmation graphique open-source développé par Google. Il permet d'initier les plus jeunes à la programmation en faisant abstraction des difficultés que présente aux premiers abord un langage de programmation.
 
+L'interface est disponible en ligne [https://mr-robotics.com/blockly/app](https://mr-robotics.com/blockly/app).
+
 À cet effet, des blocks spécifiques à la bibliothèque BRAINZY sont proposés pour faciliter la programmation de vos robots, de vos créations.
 
 * setMode
