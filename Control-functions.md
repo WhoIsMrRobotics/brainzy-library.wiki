@@ -156,7 +156,8 @@ myRobot.goTo(Xt,Yt); //Only for omnidirectional robot
 
 **Description**
 
-_goTo()_ permet de translater _myRobot_ aux coordonnées (_Xt_,_Yt_), cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme argument les coordonnées du point d'arrivé (_float_ en millimètre).
+_goTo()_ permet un déplacement absolu en translatant _myRobot_ aux coordonnées (_Xt_,_Yt_).
+Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments les coordonnées du point d'arrivé (en millimètre - _float_).
 
 **Exemples**
 ```
@@ -184,7 +185,8 @@ myRobot.translate(distance); //For directional robot
 
 **Description**
 
-_translate()_ permet de translater _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme argument la distance (_float_ en millimètre) à parcourir et la direction de déplacement. Ce dernier argument est facultatif (par défaut 0°) et concerne uniquement le mode omnidirectionel.
+_translate()_ permet un déplacement relatif en translatant _myRobot_.
+Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments la distance (_float_ en millimètre) à parcourir et la direction de déplacement. Ce dernier argument est facultatif (par défaut 0°) et concerne uniquement le mode omnidirectionel.
 
 **Exemples**
 ```
@@ -214,6 +216,46 @@ void loop(){
 
 ***
 
+### turnTo()
+
+**Syntaxe**
+```
+myRobot.turnTo(angle,rounds);
+```
+
+**Description**
+
+_turnTo()_ permet un déplacement absolu en tournant _myRobot_.
+Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments un angle de rotation (_float_ en degré), cette angle doit être compris entre plus ou moins 360° et un nombre de tours (_unsigned int_).
+
+**Exemples**
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+ myRobot.turnTo(90.);
+}
+void loop(){
+ myRobot.run();
+}
+```
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+ myRobot.turnTo(10.,2);
+}
+void loop(){
+ myRobot.run();
+}
+```
+
+***
+
 ### turn()
 
 **Syntaxe**
@@ -223,7 +265,8 @@ myRobot.turn(angle,rounds);
 
 **Description**
 
-_turn()_ permet de tourner _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments un angle de rotation (_float_ en degré), cette angle doit être compris entre plus ou moins 360° et un nombre de tours (_unsigned int_).
+_turn()_ permet un déplacement relatif en tournant _myRobot_.
+Cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments un angle de rotation (_float_ en degré), cette angle doit être compris entre plus ou moins 360° et un nombre de tours (_unsigned int_).
 
 **Exemples**
 ```
