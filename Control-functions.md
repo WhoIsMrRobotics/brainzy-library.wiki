@@ -11,6 +11,7 @@ Pour déplacer votre robot.
 * [turnTo()](./Control-functions#turnto)
 * [translate()](./Control-functions#translate)
 * [turn()](./Control-functions#turn)
+* turnAround() -- coming soon --
 * [isActionDone()](./Control-functions#isactiondone)
 * [readOrders()](./Control-functions#readorders)
 
