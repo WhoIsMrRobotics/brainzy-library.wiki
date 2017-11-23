@@ -33,6 +33,7 @@ Pour déplacer votre robot.
 * [slaved()](./Control-functions#slaved)
 * [noSlaved()](./Control-functions#noslaved)
 * [stop()](./Control-functions#stop)
+* [goTo()](./Control-functions#goto)
 * [translate()](./Control-functions#translate)
 * [turn()](./Control-functions#turn)
 * [isActionDone()](./Control-functions#isactiondone)
