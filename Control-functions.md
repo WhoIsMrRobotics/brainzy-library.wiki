@@ -218,12 +218,12 @@ void loop(){
 
 **Syntaxe**
 ```
-myRobot.turn(angle);
+myRobot.turn(angle,rounds);
 ```
 
 **Description**
 
-_turn()_ permet de tourner _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme argument un _float_ traduisant la rotation en degré à effectuer.
+_turn()_ permet de tourner _myRobot_, cette fonction ne peut être utilisée que si l'asservissement est activé (cf. la fonction [_slaved()_](./Control-functions#slaved)). La fonction ne renvoie aucune variable et prend comme arguments un angle de rotation (_float_ en degré), cette angle doit être compris entre plus ou moins 360° et un nombre de tours (_unsigned int_).
 
 **Exemples**
 ```
@@ -233,6 +233,18 @@ void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
  myRobot.slaved();
  myRobot.turn(90.);
+}
+void loop(){
+ myRobot.run();
+}
+```
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(OMNIDIRECTIONAL);
+ myRobot.slaved();
+ myRobot.turn(10.,2);
 }
 void loop(){
  myRobot.run();
