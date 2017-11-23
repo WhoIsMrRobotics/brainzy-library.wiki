@@ -48,15 +48,15 @@ void loop(){}
 
 **Syntaxe**
 ```
-myRobot.setSpeed(translationvelocity,angularvelocity); //For differential robot
-myRobot.setSpeed(xvelocity,yvelocity,angularvelocity); //For omnidirectional robot
+myRobot.setSpeed(angularvelocity,translationvelocity); //For differential robot
+myRobot.setSpeed(angularvelocity,xvelocity,yvelocity); //For omnidirectional robot
 ```
 
 **Description**
 
-_setSpeed()_ permet de définir la vitesse de translation et rotation de _myRobot_. La fonction ne renvoie aucune variable et prend comme argument d'entrée des grandeurs images des vitesses de translation et rotation variant de 0 à 255 - int 16 bits.
+_setSpeed()_ permet de définir la vitesse de translation et rotation de _myRobot_. La fonction ne renvoie aucune variable et prend comme argument d'entrée des grandeurs images des vitesses de translation et rotation variant de -255 à 255 - int 16 bits.
 
-Cette fonction est utilisée dans les fonctions _stop()_, _translate()_, _turn()_.
+Cette fonction est utilisée dans les fonctions _stop()_, _translate()_, _turn()_, _turnTo()_, _goTo()_.
 
 **Exemples**
 ```
