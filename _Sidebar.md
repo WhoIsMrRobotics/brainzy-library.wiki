@@ -22,7 +22,7 @@
 
 ## BLOCKLY
 ### Arduino blocks
-### Brainzy blocks
+### [Brainzy blocks](./BRAINZY-Blocks)
 
 ## FAQ
 
