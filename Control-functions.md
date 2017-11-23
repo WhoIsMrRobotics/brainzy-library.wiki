@@ -341,15 +341,38 @@ void loop(){
 
 **Syntaxe**
 ```
-myRobot.readOrders(hardwareSerial);
-myRobot.readOrders(&file);
+myRobot.readOrders(file);
 ```
 
 **Description**
 
-Coming soon...
+_readOrders()_ est une fonction permettant de lire les instructions d'un fichier _.txt_ stockées sur une carte microSD.
+Une instruction est de la forme : `M 500 100;`. Elle commence par une lettre se finit par un point virgule et peut contenir un ou plusieurs arguments.
+
+Le tableau suivant présente les différentes instructions possible.
+
+| Lettre        | nom           | Exemple      |
+| :-----------: |---------------|--------------|
+| `S`           | Stop          | `S;`         |
+| `M`           | Move          | `S 500 100;` |
+| `T`           | Turn          | `T 90;`      |
+| `P`           | Print         | `P Hello;`   |
+| `C`           | Coordinates   | `C 0 0 180;` |
 
 **Exemples**
 ```
-Coming soon...
+#include <BRAINZY.h>
+BRAINZY myRobot;
+File myFile;
+void setup() {
+  SD.begin(BUILTIN_SDCARD);
+  myRobot.setMode(OMNIDIRECTIONAL);
+  myRobot.slaved();
+  myFile = SD.open("namefile.txt", FILE_READ);
+}
+
+void loop() {
+	myRobot.run();
+  myRobot.readOrders(myFile);
+}
 ```
