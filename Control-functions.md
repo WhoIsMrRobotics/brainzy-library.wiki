@@ -64,7 +64,16 @@ Cette fonction est utilisée dans les fonctions _stop()_, _translate()_, _turn()
 BRAINZY myRobot;
 void setup(){
  myRobot.setMode(OMNIDIRECTIONAL);
- myRobot.setSpeed(100,200,0);
+ myRobot.setSpeed(0,100,200);
+}
+void loop(){}
+```
+```
+#include <BRAINZY.h>
+BRAINZY myRobot;
+void setup(){
+ myRobot.setMode(DIRECTIONAL);
+ myRobot.setSpeed(100,0);
 }
 void loop(){}
 ```
