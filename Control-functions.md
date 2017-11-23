@@ -72,7 +72,7 @@ void loop(){}
 #include <BRAINZY.h>
 BRAINZY myRobot;
 void setup(){
- myRobot.setMode(DIRECTIONAL);
+ myRobot.setMode(DIFFERENTIAL);
  myRobot.setSpeed(100,0);
 }
 void loop(){}
@@ -231,7 +231,7 @@ void loop(){
 
 **Syntaxe**
 ```
-myRobot.translate(distance); //For directional robot
+myRobot.translate(distance); //For differentiel robot
 myRobot.translate(distance,direction); //For omnidirectional robot
 ```
 
