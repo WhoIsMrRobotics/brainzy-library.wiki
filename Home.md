@@ -1,3 +1,5 @@
 # Bienvenue dans le wiki !
 
-Vous y trouverez toutes les informations nécessaires pour mettre en oeuvre votre projet, vos créations...
+Toutes les documents ont été déplacés et sont à présent disponibles ici :
+
+> [docs.mr-robotics.com](http://docs.mr-robotics.com)
